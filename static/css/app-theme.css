@@ -22,6 +22,24 @@ body{background:radial-gradient(circle at 12% 4%,rgba(37,99,235,.14),transparent
 .dashboard .section,.dashboard .profile-card,.dashboard .rank-card,.dashboard .stat-card{background:linear-gradient(145deg,rgba(16,22,43,.96),rgba(20,14,47,.94));border-color:rgba(96,165,250,.2)}
 .dashboard .train-btn,.dashboard .ai-coach-button{background:linear-gradient(100deg,var(--app-green),var(--app-cyan));color:#07111b;box-shadow:0 0 20px rgba(94,234,212,.2)}
 
+/* PitchPro clean theme: black, lime, and light blue. */
+:root{--app-navy:#07090b;--app-panel:#101419;--app-panel-2:#151b21;--app-blue:#8bdcff;--app-cyan:#8bdcff;--app-purple:#8bdcff;--app-green:#b7ff35;--theme-line:#26333d}
+body,.dashboard{background:var(--app-navy)!important;color:#f5f7f8!important}
+.app .sidebar{width:248px!important;background:#0c1013!important;border-right:1px solid var(--theme-line)!important;box-shadow:none!important}
+.app .topbar{background:#0c1013!important;border-bottom:1px solid var(--theme-line)!important;backdrop-filter:none!important}
+.app .logo span,.app .eyebrow,.app .crumb span,.app .section-link,.app .status:before,.app .match-clock{color:var(--app-green)!important}
+.app .nav a,.app .sidebar-link{position:relative!important;background:transparent!important;transform:none!important;box-shadow:none!important;color:#a8b4bd!important}
+.app .nav a:after,.app .sidebar-link:after{content:"";position:absolute;left:12px;bottom:4px;width:28px;height:2px;background:var(--app-green);opacity:0;transform:scaleX(0);transform-origin:left;transition:transform .16s ease,opacity .16s ease}
+.app .nav a:hover,.app .nav a.active,.app .sidebar-link:hover,.app .sidebar-link.active{background:transparent!important;color:#f5f7f8!important;transform:none!important;box-shadow:none!important}
+.app .nav a:hover:after,.app .nav a:focus-visible:after,.app .nav a.active:after,.app .sidebar-link:hover:after,.app .sidebar-link:focus-visible:after,.app .sidebar-link.active:after{opacity:1;transform:scaleX(1)}
+.app .top-link,.app .action-btn.primary,.app .match-btn.primary,.app .send-btn,.app .upload-btn{background:var(--app-green)!important;color:#071006!important;box-shadow:none!important}
+.app .board-panel,.app .coach-panel,.app .iq-card,.app .profile-card,.app .rank-card,.app .stat-card,.app .panel,.app .chat,.app .welcome,.app .match-upload,.app .feature,.app .card,.app .skill-card,.app .summary-chip,.app .unlock,.app .message,.app .quick-btn{background:var(--app-panel)!important;border-color:var(--theme-line)!important;box-shadow:none!important}
+.app .board-panel:hover,.app .coach-panel:hover,.app .iq-card:hover,.app .profile-card:hover,.app .rank-card:hover,.app .stat-card:hover,.app .panel:hover,.app .match-upload:hover,.app .quick-btn:hover,.app .action-btn:hover,.app .match-btn:hover{border-color:var(--app-blue)!important;box-shadow:none!important;transform:none!important}
+.app input,.app select,.app textarea{background:#0c1013!important;border-color:var(--theme-line)!important}.app input:focus,.app select:focus,.app textarea:focus{border-color:var(--app-blue)!important;box-shadow:none!important}
+.app .blue,.app .red{box-shadow:none!important}
+.app .footer{border-top-color:var(--theme-line)!important}
+@media(max-width:900px){.app .sidebar{display:flex!important;position:fixed!important;z-index:100!important;left:0!important;top:0!important;bottom:0!important;width:218px!important;transform:translateX(-100%);transition:transform .16s ease}.app .sidebar:hover,.app .sidebar:focus-within{transform:translateX(0)}.app .main{width:100%!important}.app .topbar{padding:0 18px!important}}
+
 /* Keep all app controls steady on hover, focus, and press. */
 button,input[type="button"],input[type="submit"],input[type="reset"],.cta,.secondary-btn,.complete-btn,.back-btn,.top-link,.upload-btn,.send-btn,.login-btn,.signup-btn,.train-btn,.ai-coach-button,.action-btn,.match-btn,.quick-btn,.program-banner button,.arrow,.social-btn,.button,.agenda-button{transition:none!important;animation:none!important;transform:none!important;filter:none!important;text-shadow:none!important}
 button:hover,button:focus,button:active,input[type="button"]:hover,input[type="button"]:focus,input[type="submit"]:hover,input[type="submit"]:focus,.cta:hover,.secondary-btn:hover,.complete-btn:hover,.back-btn:hover,.top-link:hover,.upload-btn:hover,.send-btn:hover,.login-btn:hover,.signup-btn:hover,.train-btn:hover,.ai-coach-button:hover,.action-btn:hover,.match-btn:hover,.quick-btn:hover,.program-banner button:hover,.arrow:hover,.social-btn:hover,.button:hover,.agenda-button:hover{transition:none!important;animation:none!important;transform:none!important;filter:none!important;box-shadow:none!important;text-shadow:none!important}
