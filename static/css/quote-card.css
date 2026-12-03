@@ -6,6 +6,14 @@
 @keyframes pp-quote-change{0%{opacity:.35;transform:translateY(5px)}100%{opacity:1;transform:none}}
 @media(max-width:600px){.pp-quote-card{right:12px;bottom:12px;width:calc(100vw - 24px);padding:12px 14px}.pp-quote-text{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.pp-quote-card,.pp-quote-card.pp-quote-change{animation:none}}
+
+/* Final clean palette: black, lime, neon blue, and the shared site fonts. */
+.pp-quote-card,.pp-dashboard-quote{background:#101214!important;background-image:none!important;border:1px solid #19d9ff!important;box-shadow:none!important;backdrop-filter:none!important;animation:none!important;font-family:'Inter',sans-serif!important}
+.pp-quote-card:before{color:#b7ff35!important}
+.pp-quote-text{color:#f5f7f8!important;font-family:'Inter',sans-serif!important}
+.pp-quote-author{color:#19d9ff!important;font-family:'Space Grotesk',sans-serif!important}
+.pp-dashboard-quote:after{display:none!important;content:none!important;animation:none!important}
+.pp-dashboard-quote:hover{transform:none!important;box-shadow:none!important}
 .pp-dashboard-quote{isolation:isolate;overflow:hidden;pointer-events:auto;cursor:default;border-color:transparent;background:linear-gradient(135deg,rgba(8,13,32,.96),rgba(29,15,55,.96));transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease}
 .pp-dashboard-quote:after{content:"";position:absolute;inset:0;z-index:-1;padding:1px;border-radius:inherit;background:conic-gradient(from 0deg,#a3ff12,#5eead4,#60a5fa,#a855f7,#f472b6,#a3ff12);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:pp-quote-orbit 5s linear infinite}
 .pp-dashboard-quote:before{position:relative;z-index:1}
