@@ -58,3 +58,16 @@ body *{animation:none!important;transition:none!important}
 /* Standard app buttons get the same restrained lift; navigation stays steady. */
 .app .top-link,.app .action-btn.primary,.app .match-btn.primary,.app .send-btn,.app .upload-btn,.app .action-btn,.app .match-btn,.app .quick-btn,.app .complete-btn,.app button{transition:transform .18s ease,box-shadow .18s ease,filter .18s ease!important}
 .app .top-link:hover,.app .action-btn.primary:hover,.app .match-btn.primary:hover,.app .send-btn:hover,.app .upload-btn:hover,.app .action-btn:hover,.app .match-btn:hover,.app .quick-btn:hover,.app .complete-btn:hover,.app button:hover{background:var(--app-green)!important;color:#071006!important;transform:translateY(-3px)!important;box-shadow:0 8px 18px rgba(183,255,53,.16)!important;filter:none!important}
+
+/* Final palette and typography: black, lime, neon blue only. */
+:root{--app-navy:#050607;--app-panel:#101214;--app-panel-2:#171a1d;--app-blue:#19d9ff;--app-cyan:#19d9ff;--app-purple:#19d9ff;--app-green:#b7ff35;--theme-line:#2a3035}
+html,body,.dashboard{background:var(--app-navy)!important;color:#f5f7f8!important;font-family:'Inter',sans-serif!important}
+body:before,body:after{display:none!important;content:none!important;background:none!important;box-shadow:none!important;filter:none!important}
+h1,h2,h3,h4,h5,h6,.logo,.eyebrow,.nav-label,.crumb{font-family:'Space Grotesk',sans-serif!important}
+.app .sidebar,.app .topbar,.app .board-panel,.app .coach-panel,.app .iq-card,.app .profile-card,.app .rank-card,.app .stat-card,.app .panel,.app .chat,.app .welcome,.app .match-upload,.app .feature,.app .card,.app .skill-card,.app .summary-chip,.app .unlock,.app .message,.app .quick-btn,.dashboard .section,.dashboard .profile-card,.dashboard .rank-card,.dashboard .stat-card{background:var(--app-panel)!important;background-image:none!important;border-color:var(--theme-line)!important;box-shadow:none!important}
+.app .field{background:var(--app-panel-2)!important;background-image:none!important;box-shadow:none!important;border-color:var(--theme-line)!important}
+.app .logo span,.app .eyebrow,.app .crumb span,.app .section-link,.app .status:before,.app .match-clock{color:var(--app-green)!important}
+.app .ai-status{color:var(--app-blue)!important}
+.app .top-link,.app .action-btn.primary,.app .match-btn.primary,.app .send-btn,.app .upload-btn{background:var(--app-green)!important;color:#071006!important}
+.app .top-link:hover,.app .action-btn.primary:hover,.app .match-btn.primary:hover,.app .send-btn:hover,.app .upload-btn:hover,.app .action-btn:hover,.app .match-btn:hover,.app .quick-btn:hover,.app .complete-btn:hover,.app button:hover{transition:transform .22s ease,box-shadow .22s ease,background-color .22s ease!important;transform:translateY(-3px)!important;box-shadow:0 8px 18px rgba(25,217,255,.18)!important;background:var(--app-green)!important;color:#071006!important}
+.app .nav a:hover,.app .nav a.active,.app .sidebar-link:hover,.app .sidebar-link.active{background:transparent!important;color:#a7adb3!important;transform:none!important;box-shadow:none!important}
