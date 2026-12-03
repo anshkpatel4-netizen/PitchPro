@@ -184,6 +184,7 @@ body .pitchpro-chart tbody tr:hover{background:inherit!important;box-shadow:none
 body .cta:hover,body .ghost:hover,body .secondary-btn:hover,body .complete-btn:hover,body .back-btn:hover,body .top-link:hover,body .upload-btn:hover,body .send-btn:hover,body .arrow:hover{background:inherit!important;border-color:inherit!important;color:inherit!important;box-shadow:none!important;transform:none!important;filter:none!important}
 
 /* Final navigation mode: horizontal top bar with underline-only nav hover. */
+/* GitHub Pages deployment marker: top navigation and button lift. */
 body:has(.navbar){padding-left:0!important;padding-top:0!important}
 .navbar{position:sticky!important;inset:auto 0 auto 0!important;width:100%!important;height:auto!important;min-height:70px!important;padding:16px 8vw!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:24px!important;overflow:visible!important}
 .navbar .nav-links{display:flex!important;flex-direction:row!important;align-items:center!important;gap:8px!important;width:auto!important;overflow:visible!important}
