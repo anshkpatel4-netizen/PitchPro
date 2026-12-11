@@ -14,6 +14,7 @@
 .pp-quote-author{color:#19d9ff!important;font-family:'Space Grotesk',sans-serif!important}
 .pp-dashboard-quote:after{display:none!important;content:none!important;animation:none!important}
 .pp-dashboard-quote:hover{transform:none!important;box-shadow:none!important}
+.pp-quote-card,.pp-dashboard-quote{display:none!important}
 .pp-dashboard-quote{isolation:isolate;overflow:hidden;pointer-events:auto;cursor:default;border-color:transparent;background:linear-gradient(135deg,rgba(8,13,32,.96),rgba(29,15,55,.96));transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease}
 .pp-dashboard-quote:after{content:"";position:absolute;inset:0;z-index:-1;padding:1px;border-radius:inherit;background:conic-gradient(from 0deg,#a3ff12,#5eead4,#60a5fa,#a855f7,#f472b6,#a3ff12);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:pp-quote-orbit 5s linear infinite}
 .pp-dashboard-quote:before{position:relative;z-index:1}
