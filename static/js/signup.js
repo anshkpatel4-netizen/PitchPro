@@ -5,7 +5,7 @@ import {
   createUserWithEmailAndPassword,
   doc,
   setDoc
-} from "./firebase.js";
+} from "./firebase.js?v=auth-fix";
 
 const dobInput = document.getElementById("dob");
 const roleInput = document.getElementById("role");

@@ -3,12 +3,47 @@ import {
   signInWithEmailAndPassword,
   provider,
   signInWithPopup,
+  signInWithRedirect,
+  getRedirectResult,
   setDoc,
   updateDoc,
   getDoc, 
   doc,
   db,
-} from "./firebase.js";
+} from "./firebase.js?v=auth-fix";
+
+async function saveGoogleProfile(user, role) {
+  const ref = doc(db, "users", user.uid);
+  const snap = await getDoc(ref);
+
+  if (!snap.exists()) {
+    await setDoc(ref, {
+      firstName: "Pitch",
+      lastName: "Pro",
+      dob: "",
+      program: "beginner",
+      email: user.email,
+      position: "Striker",
+      foot_type: "ambipedal",
+      xp: 0,
+      level: 1,
+      sessionsCompleted: 0,
+      role,
+    });
+  } else {
+    await updateDoc(ref, { role });
+  }
+}
+
+getRedirectResult(auth).then(async (result) => {
+  if (!result?.user) return;
+  const role = localStorage.getItem("pitchpro-google-role") || "player";
+  localStorage.removeItem("pitchpro-google-role");
+  await saveGoogleProfile(result.user, role);
+  window.location.href = "dashboard.html";
+}).catch((error) => {
+  alert(error.message);
+});
 
 document.getElementById("loginBtn").addEventListener("click", async () => {
 
@@ -51,33 +86,16 @@ document.getElementById("google-btn").addEventListener("click", async () => {
       provider,
     );
 
-    const user = result.user;
-    const ref = doc(db, "users", user.uid);
-    const snap = await getDoc(ref);
-
-    if (!snap.exists()){
-      await setDoc(ref, {
-        firstName:"Pitch",
-        lastName:"Pro",
-        dob: "06162026",
-        program: "beginner",
-        email: user.email,
-        position: "Striker",
-        foot_type: "ambipedal",
-        xp: 0,
-        level: 1,
-        sessionsCompleted: 0,
-        role,
-      } 
-      )
-    } else {
-      await updateDoc(ref, { role });
-    }
+    await saveGoogleProfile(result.user, role);
 
     window.location.href = "dashboard.html";
 
   } catch (error) {
-
+    if (["auth/popup-blocked", "auth/popup-closed-by-user", "auth/cancelled-popup-request"].includes(error.code)) {
+      localStorage.setItem("pitchpro-google-role", role);
+      await signInWithRedirect(auth, provider);
+      return;
+    }
     alert(error.message);
 
   }
