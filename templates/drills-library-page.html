@@ -135,7 +135,7 @@
       </div>
       <div class="hero-stat">
        <strong id="drillCount">
-        8 DRILLS
+        58 DRILLS
        </strong>
        <small>
         READY TO EXPLORE
@@ -321,7 +321,7 @@
         </p>
        </div>
        <span class="section-link">
-        8 TRAINING OPTIONS
+        58 TRAINING OPTIONS
        </span>
       </div>
       <div class="drill-list" id="drillList">
@@ -517,6 +517,20 @@
          +10 XP
         </span>
        </article>
+       {% for slug, drill in extra_drills.items() %}
+       <article class="drill" data-category="{{ drill.category }}" data-difficulty="{{ drill.difficulty }}" data-search="{{ drill.name }} {{ drill.category }} {{ drill.equipment }} {{ drill.focus }}">
+        <div class="drill-icon">{{ drill.icon }}</div>
+        <div>
+         <h3>{{ drill.name }}</h3>
+         <p>{{ drill.category }} &middot; {{ drill.equipment }} &middot; {{ drill.focus }}</p>
+        </div>
+        <div class="drill-meta">
+         <strong>{{ drill.duration }}</strong>
+         <small>{{ drill.difficulty }}</small>
+        </div>
+        <a class="xp-pill" href="/drills/{{ slug }}">Open drill</a>
+       </article>
+       {% endfor %}
       </div>
       <div class="empty" id="emptyState">
        No drills match those filters. Try another search.

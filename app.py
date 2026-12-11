@@ -14,6 +14,7 @@ from dotenv import load_dotenv
 from groq import Groq
 
 import Firebasehelper
+from drill_data import DRILL_EXPANSION
 
 
 # =========================
@@ -58,6 +59,8 @@ DRILLS = {
     "shoulder-check-routine": {"name": "Shoulder-Check Routine", "category": "Game IQ", "difficulty": "Beginner", "duration": "6 min", "xp": "+10 XP", "icon": "⌾", "summary": "Create the habit of scanning before receiving so your next decision is faster.", "equipment": "1 ball and a partner or open space", "focus": "Information before the ball arrives.", "steps": ["Before the pass, look over both shoulders and name what you see.", "Move into a new angle instead of waiting in the same lane.", "Scan again as the ball travels, then receive with your body open.", "Add a passive defender or a color call to make the decision realistic."], "points": ["Scan early", "Scan again while the ball travels", "Use your information", "Move after you pass"], "mistakes": ["Only looking at the ball", "Scanning without changing position", "Forgetting the second scan"], "video_query": "soccer scanning shoulder check receiving drill"}
 }
 
+DRILLS.update(DRILL_EXPANSION)
+
 
 # =========================
 # PAGES
@@ -90,7 +93,7 @@ def foundation():
 
 @app.route("/drills-library")
 def drill_library():
-    return render_template("drills-library-page.html")
+    return render_template("drills-library-page.html", extra_drills=DRILL_EXPANSION)
 
 
 @app.route("/drills/<slug>")
