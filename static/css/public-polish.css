@@ -213,6 +213,12 @@ body .cta,body .secondary-btn,body .complete-btn,body .back-btn,body .top-link,b
 body .cta:hover,body .secondary-btn:hover,body .complete-btn:hover,body .back-btn:hover,body .top-link:hover,body .upload-btn:hover,body .send-btn:hover,body .login-btn:hover,body .signup-btn:hover,body .train-btn:hover,body .ai-coach-button:hover,body .action-btn:hover,body .match-btn:hover,body .quick-btn:hover,body .program-banner button:hover,body .arrow:hover,body .social-btn:hover,body .button:hover,body .agenda-button:hover,body .ghost:hover{transform:translateY(-3px)!important;box-shadow:0 8px 18px rgba(25,217,255,.18)!important;filter:none!important}
 body .cta:hover,body .secondary-btn:hover,body .complete-btn:hover,body .top-link:hover,body .upload-btn:hover,body .send-btn:hover,body .login-btn:hover,body .signup-btn:hover,body .train-btn:hover,body .ai-coach-button:hover,body .action-btn:hover,body .match-btn:hover,body .quick-btn:hover,body .program-banner button:hover,body .arrow:hover,body .social-btn:hover,body .button:hover,body .agenda-button:hover{background:var(--theme-lime)!important;color:#071006!important;border-color:var(--theme-lime)!important}
 
+/* Hero CTAs: one underline effect, with no lift or glow. */
+body .hero .cta,body .hero .ghost{position:relative!important;transform:none!important;box-shadow:none!important}
+body .hero .cta:after,body .hero .ghost:after{content:""!important;display:block!important;position:absolute!important;left:0!important;right:0!important;bottom:-7px!important;width:auto!important;height:2px!important;border:0!important;border-radius:0!important;background:linear-gradient(90deg,var(--theme-lime),var(--theme-blue))!important;opacity:0!important;transform:scaleX(0)!important;transform-origin:left!important;transition:transform .22s ease,opacity .22s ease!important;box-shadow:none!important}
+body .hero .cta:hover,body .hero .ghost:hover{transform:none!important;box-shadow:none!important;filter:none!important}
+body .hero .cta:hover:after,body .hero .ghost:hover:after{opacity:1!important;transform:scaleX(1)!important}
+
 /* Final navigation and levels-table polish. */
 body .navbar .nav-links a:hover:after,body .navbar .nav-links a:focus-visible:after,body .navbar .nav-item:hover:after,body .navbar .nav-item:focus-within:after{background:linear-gradient(90deg,var(--theme-lime),var(--theme-blue))!important}
 body .pitchpro-chart tbody tr{transition:background-color .2s ease,box-shadow .2s ease!important}
